@@ -1,0 +1,5 @@
+office_name,email,phone,hours,location,description,source
+IT Support,support@example.edu,203-000-0000,Mon-Fri 8:30am-4:30pm,Library Commons,Technology support for accounts devices and campus systems,Sample structured data
+Bursar,bursar@example.edu,203-000-0001,Mon-Fri 8:30am-4:30pm,Maxcy Hall,Student billing payment and account questions,Sample structured data
+Registrar,registrar@example.edu,203-000-0002,Mon-Fri 8:30am-4:30pm,Maxcy Hall,Registration records transcripts and academic calendar questions,Sample structured data
+Financial Aid,finaid@example.edu,203-000-0003,Mon-Fri 8:30am-4:30pm,Student Services,Scholarship FAFSA and aid questions,Sample structured data

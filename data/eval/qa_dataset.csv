@@ -1,0 +1,9 @@
+question,ground_truth,expected_route
+What are the core courses required for the Data Science program?,"Core courses include DSCI 6001, 6002, 6003, 6004, 6007, 6011, plus internship or capstone.",program
+What are the special courses for the Data Science program?,"Special topics include Computer Vision, AI and Cybersecurity, Bayesian Data Analysis, Autonomous Vehicles, and related advanced topics.",program
+What are the Bursar Office hours?,"Bursar Office hours are Monday through Friday, 8:30am to 4:30pm.",office
+When is the add/drop deadline?,"The sample add/drop deadline is 2026-09-06.",deadline
+How many days until the add/drop deadline?,"The system should calculate days until 2026-09-06.",calculation
+Who should I contact for transcript questions?,"Registrar handles transcript and academic record questions.",office
+What are the project requirements for the NLP course?,"The answer should come from retrieved course documents if available.",rag
+What are the required textbooks for Deep Learning?,"The answer should come from retrieved course documents if available.",rag

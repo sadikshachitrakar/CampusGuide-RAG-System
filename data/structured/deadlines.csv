@@ -1,0 +1,5 @@
+event,date,description,source
+add_drop_deadline,2026-09-06,Last day to add or drop a course for the fall term,Sample academic calendar
+tuition_payment_due,2026-08-15,Fall term tuition payment due date,Sample bursar calendar
+graduation_application_deadline,2026-10-01,Deadline to apply for graduation,Sample registrar calendar
+registration_opens,2026-04-10,Registration opens for continuing students,Sample registrar calendar

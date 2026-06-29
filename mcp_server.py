@@ -37,4 +37,4 @@ def calculate_days_until(date_string: str) -> str:
 
 
 if __name__ == "__main__":
-    mcp.run(transport="stdio")
+    mcp.run(transport="streamable-http")

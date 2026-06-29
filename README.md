@@ -167,7 +167,7 @@ streamlit run app/demo_client.py
 ## Run MCP server
 
 ```bash
-python src/mcp_server.py
+python mcp_server.py
 ```
 
 ## Run evaluation
@@ -204,6 +204,3 @@ http://localhost:8000
 
 The assistant is designed to avoid unsupported answers. If document retrieval or structured lookup does not produce enough evidence, the graph retries with a rewritten query. If evidence is still weak, it returns a fallback instead of guessing.
 
-## Resume bullet
-
-Re-architected CampusGuide from a single-step RAG system into an agentic university assistant using LangGraph, tool-calling, and MCP; added document retrieval, structured office/deadline lookup, date calculation, retrieval grading, query rewrite, grounding verification, evaluation, FastAPI, and Docker deployment.
